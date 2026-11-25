@@ -8,7 +8,7 @@ unsigned int hash(char *name)
 
     for (int i = 0; name[i] != '\0'; i++)
     {
-        hash_value += name[i];
+        hash_value = hash_value * 31 + name[i];
     }
 
     return hash_value % TABLE_SIZE;
